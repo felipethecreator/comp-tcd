@@ -1,0 +1,26 @@
+int x;
+float total;
+double media;
+x = 10;
+total = x + 3.14;
+media = total / 2.0;
+// este eh um comentario de linha
+if x >= 10;
+if x <= 100;
+if x == 42;
+/* este eh um
+comentario de bloco */
+while x != 0;
+char nome;
+void funcao;
+return x * total + 5 / 2;
+for i + 1;
+/* outro comentario de bloco em uma linha */
+int @valor;
+int #erro;
+int resultado;
+x + y - z * w / k;
+3.14 + 2.71;
+1000;
+// ultimo comentario
+$
