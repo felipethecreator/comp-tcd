@@ -1,0 +1,23 @@
+int a;
+float b;
+a = 5;
+b = a + 2.5;
+if a >= 10;
+while b != 0;
+if a == b;
+if a <= 100;
+if b > 3.14;
+if a < b;
+// comentario de linha ignorado
+/* comentario
+de bloco
+ignorado */
+return a * b + 10 / 2 - 1;
+char nome_variavel;
+int x1;
+for i + 1;
+int @invalido;
+double #erro;
+void teste;
+1000 + 2.71;
+$
